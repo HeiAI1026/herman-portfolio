@@ -1,0 +1,42 @@
+.hq-watermark-overlay {
+  position: absolute;
+  z-index: 5;
+  display: block;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  contain: paint;
+}
+
+.hq-watermark-overlay__text {
+  position: absolute;
+  top: 34%;
+  left: 31%;
+  color: rgba(255, 255, 255, .64);
+  font: 700 clamp(11px, 3cqw, 24px)/1.2 Inter, Arial, sans-serif;
+  letter-spacing: .08em;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .72), 0 0 12px rgba(0, 0, 0, .35);
+  white-space: nowrap;
+  transform: translate(-50%, -50%) rotate(-15deg);
+  animation: hq-watermark-drift 13s ease-in-out infinite alternate;
+  animation-play-state: paused;
+}
+
+.hq-watermark-overlay.is-visible .hq-watermark-overlay__text {
+  animation-play-state: running;
+}
+
+.hq-watermark-overlay {
+  container-type: inline-size;
+}
+
+@keyframes hq-watermark-drift {
+  0% { top: 34%; left: 31%; }
+  50% { top: 63%; left: 67%; }
+  100% { top: 42%; left: 52%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hq-watermark-overlay__text { animation: none; top: 50%; left: 50%; }
+}
