@@ -3,230 +3,294 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Herman | 跨境电商视觉设计师</title>
+    <title>Herman QC | AI 电商视觉系统设计师</title>
     <meta
       name="description"
-      content="Herman 专注 Amazon Listing、A+、包装、品牌 VI、3D / C4D Motion 与 Product Videos / AI Video 的个人设计作品集。"
-    />
-    <link
-      rel="preload"
-      as="image"
-      href="media/set-10/img-0939.webp"
-      imagesrcset="media/set-10/img-0940.webp 720w, media/set-10/img-0939.webp 1200w, media/set-10/img-0941.webp 1600w, media/set-10/img-0942.webp 2200w"
-      imagesizes="100vw"
-      fetchpriority="high"
+      content="Herman QC 是一名 AI 电商视觉系统设计师，结合品牌设计、Amazon Listing / A+、3D 与 AI，让跨境电商产品卖点更清晰，让多 SKU 内容更统一、更高效。"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="hero-ip.css?v=2" />
+    <link rel="stylesheet" href="featured-work.css?v=3" />
+    <link rel="stylesheet" href="approach.css?v=8" />
+    <link rel="stylesheet" href="site-nav.css?v=3" />
+    <link rel="stylesheet" href="header-align.css?v=4" />
+    <script src="assets-manifest.js" defer></script>
+    <script src="project-groups.js" defer></script>
+    <script src="featured-carousel.js" defer></script>
+    <script src="approach.js?v=3" defer></script>
+    <script src="site-nav.js?v=3" defer></script>
   </head>
   <body class="home-page">
-    <div class="splash-intro" data-splash aria-hidden="true">
-      <img
-        class="splash-bg"
-        src="media/set-10/img-0939.webp"
-        srcset="media/set-10/img-0940.webp 720w, media/set-10/img-0939.webp 1200w, media/set-10/img-0941.webp 1600w, media/set-10/img-0942.webp 2200w"
-        sizes="100vw"
-        width="1200"
-        height="672"
-        alt=""
-      />
-      <div class="splash-glow" aria-hidden="true"></div>
-      <div class="splash-content">
-        <p class="splash-kicker">Portfolio 2026</p>
-        <strong>Herman</strong>
-        <span>跨境电商视觉设计师 / E-commerce Visual Designer</span>
-      </div>
-      <button class="splash-skip" type="button" data-splash-skip>Skip</button>
-    </div>
-
     <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="Herman home">Herman</a>
-      <nav class="main-nav" aria-label="Primary navigation">
-        <a href="#work">Work <span>6</span></a>
-        <a href="#about">About</a>
+      <a class="brand" href="#top" aria-label="Herman QC，返回首页">Herman QC</a>
+      <nav class="main-nav" id="site-primary-nav" aria-label="主导航">
+        <a href="#featured">精选项目</a>
+        <a href="#about">关于我</a>
+        <details class="nav-more">
+          <summary>其他项目 <span class="nav-more__chevron" aria-hidden="true"></span></summary>
+          <div class="nav-submenu">
+            <div class="nav-submenu__inner" data-project-menu></div>
+          </div>
+        </details>
+        <a class="nav-contact-mobile" href="#contact">联系我</a>
       </nav>
-      <a class="header-link" href="#contact">Contact</a>
+      <a class="header-link" href="#contact">联系我</a>
+      <button class="nav-menu-toggle" type="button" aria-controls="site-primary-nav" aria-expanded="false" aria-label="打开导航菜单"><span>菜单</span><i aria-hidden="true"></i></button>
     </header>
 
     <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-shade"></div>
-        <div class="hero-motion" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
+      <section class="hero hero-immersive" aria-labelledby="hero-title">
+        <div class="hero-space" aria-hidden="true">
+          <div class="hero-backdrop">
+            <img class="hero-backdrop-image" src="assets/hero-herman-3d-background-v1.webp" alt="" width="1536" height="1024" fetchpriority="high" decoding="async" />
+          </div>
+          <div class="hero-figure-stage">
+            <svg class="hero-orbit-line" aria-hidden="true" focusable="false" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="hero-orbit-gradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#9b5cff" />
+                  <stop offset="50%" stop-color="#d18aff" />
+                  <stop offset="100%" stop-color="#8a42ff" />
+                </linearGradient>
+              </defs>
+              <path class="hero-orbit-line__halo" />
+              <path class="hero-orbit-line__core" />
+              <path class="hero-orbit-line__spark" pathLength="1000" />
+            </svg>
+            <span class="hero-ground-contact hero-ground-contact--rear"></span>
+            <span class="hero-ground-contact hero-ground-contact--front"></span>
+            <div class="hero-tools-back" aria-hidden="true"></div>
+            <div class="hero-character-float">
+              <img class="hero-character" src="assets/hero-herman-3d-character-v1.webp" alt="" width="1536" height="1024" fetchpriority="high" decoding="async" />
+            </div>
+            <svg class="hero-orbit-line hero-orbit-line--front" aria-hidden="true" focusable="false" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="hero-orbit-front-gradient" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#aa68ff" />
+                  <stop offset="55%" stop-color="#e2a5ff" />
+                  <stop offset="100%" stop-color="#a855f7" />
+                </linearGradient>
+              </defs>
+              <path class="hero-orbit-line__halo" />
+              <path class="hero-orbit-line__core" />
+              <path class="hero-orbit-line__spark" pathLength="1000" />
+            </svg>
+            <div class="hero-tools">
+              <span class="hero-tool hero-tool--ps"><span>Ps</span></span>
+              <span class="hero-tool hero-tool--ai"><span>Ai</span></span>
+              <span class="hero-tool hero-tool--c4d"><span>C4D</span></span>
+            </div>
+          </div>
+          <div class="hero-space-wash"></div>
         </div>
-        <figure class="hero-3d-visual" aria-hidden="true">
-          <img
-            src="media/set-10/img-0939.webp"
-            srcset="media/set-10/img-0940.webp 720w, media/set-10/img-0939.webp 1200w, media/set-10/img-0941.webp 1600w, media/set-10/img-0942.webp 2200w"
-            sizes="100vw"
-            width="1200"
-            height="672"
-            alt=""
-            fetchpriority="high"
-            decoding="async"
-          />
-        </figure>
-        <div class="hero-content">
-          <h1 id="hero-title">
-            <span class="hero-name">Herman</span>
-            <span class="hero-cn">跨境电商</span>
-            <span class="hero-cn">视觉设计师</span>
-          </h1>
-          <p class="hero-role">E-commerce Visual Designer</p>
-          <p class="hero-copy">
-            Amazon Listing / A+ Content / Packaging / Brand Identity / 3D Motion / AI Video
-            <span>为全球产品品牌打造更清晰、更有吸引力的视觉内容。</span>
-          </p>
-          <div class="hero-actions" aria-label="Primary actions">
-            <a class="button button-primary" href="#work">View selected work</a>
-            <a class="button button-ghost" href="#contact">Start a project</a>
+        <div class="hero-layout">
+          <div class="hero-intro">
+            <p class="hero-eyebrow"><span class="hero-eyebrow-line"></span> HERMAN QC <span class="hero-eyebrow-divider">/</span> AI COMMERCE VISUAL DESIGNER</p>
+            <h1 class="hero-statement" id="hero-title">让产品被看见，<br /><span>也被看懂。</span></h1>
+            <p class="hero-positioning">我是 Herman QC，专注跨境电商的品牌与商品视觉。<br class="desktop-break" />我用设计、3D 与 AI，将复杂卖点转化为清晰、一致、可扩展的视觉系统。</p>
+            <div class="hero-immersive-actions" aria-label="首屏操作">
+              <a class="hero-explore" href="#featured"><span class="hero-explore-icon" aria-hidden="true">↗</span><span>探索作品</span></a>
+              <a class="hero-contact" href="#contact">聊聊合作 <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero-disciplines" aria-label="核心领域">
+              <div><span>01</span><strong>品牌 VI</strong><small>BRAND IDENTITY</small></div>
+              <div><span>02</span><strong>产品包装</strong><small>PRODUCT PACKAGING</small></div>
+              <div><span>03</span><strong>产品视觉</strong><small>PRODUCT VISUALS</small></div>
+              <div><span>04</span><strong>3D 动态</strong><small>3D MOTION</small></div>
+              <div><span>05</span><strong>AIGC</strong><small>AI 生成内容 / GENERATED CONTENT</small></div>
+            </div>
+          </div>
+          <div class="hero-bottomline" aria-hidden="true">
+            <span>VISUAL STRATEGY <b>·</b> AI + 3D <b>·</b> E-COMMERCE</span>
+            <span class="hero-scroll-cue">SCROLL TO EXPLORE <i></i></span>
           </div>
         </div>
       </section>
 
-      <section class="marquee" aria-label="Portfolio categories">
-        <div class="marquee-track">
-          <span>Amazon Listing Design</span>
-          <span>Amazon A+</span>
-          <span>Packaging Design</span>
-          <span>Brand Identity / VI</span>
-          <span>3D / C4D Motion</span>
-          <span>Product Videos / AI Video</span>
-          <span>Amazon Listing Design</span>
-          <span>Amazon A+</span>
-          <span>Packaging Design</span>
-          <span>Brand Identity / VI</span>
-          <span>3D / C4D Motion</span>
-          <span>Product Videos / AI Video</span>
-        </div>
-      </section>
-
-      <section class="work section-pad" id="work" aria-labelledby="work-title">
-        <div class="section-heading work-heading">
-          <div>
-            <p class="section-kicker">Selected projects</p>
-            <h2 id="work-title">Work <span>(6)</span></h2>
+      <section class="featured-work" id="featured" aria-labelledby="featured-title">
+        <div class="featured-work__inner">
+          <div class="featured-work__topline">
+            <p><span class="featured-work__signal" aria-hidden="true"></span> COMPLETE PROJECTS / 01—09</p>
+            <span>AMAZON VISUAL STORYTELLING</span>
           </div>
-          <p>A selection of Amazon listing images, A+ pages, packaging systems, brand identity work, 3D scenes, and product videos.</p>
-        </div>
-
-        <div class="work-grid">
-          <a class="work-card" href="project.html?case=listing">
-            <div class="case-visual">
-              <img class="cover-media" src="media/set-10/img-0943.webp" alt="Amazon Listing Design" loading="lazy" decoding="async" />
+          <div class="featured-work__heading">
+            <div><p class="featured-work__eyebrow">WORK / 完整项目</p><h2 id="featured-title">让每个卖点，<span>都有自己的画面。</span></h2></div>
+            <p>面对不同品类，我用场景、渲染与信息设计，找到各自的表达方式。</p>
+          </div>
+          <div class="featured-carousel" role="region" aria-roledescription="carousel" aria-label="九个完整项目" tabindex="0" data-carousel>
+            <div class="featured-carousel__viewport">
+              <div class="featured-carousel__track" data-carousel-track>
+                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="1 / 9，三合一饮水机" data-slide>
+                  <a class="featured-carousel__image" href="complete-case.html?project=a01" aria-label="查看三合一饮水机完整项目"><img src="assets/完整项目/a01-3-in-1 Water Dispenser/Main Image1.webp?v=3925e3b92f68" alt="三合一饮水机白底主图" width="1600" height="1600" loading="eager" fetchpriority="high"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">01 / 09 · KITCHEN APPLIANCE</span><h3>3-in-1<br>Water Dispenser</h3><p>三合一饮水机 · 产品主图、Listing 与高级 A+。</p><a href="complete-case.html?project=a01" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+                </article>
+                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="2 / 9，AOTOS E3 电动滑板车" data-slide inert aria-hidden="true">
+                  <a class="featured-carousel__image" href="complete-case.html?project=a02" aria-label="查看 AOTOS E3 完整项目"><img src="assets/完整项目/a02-Electric Scooter E3/Main Image.webp?v=ccdd2fae76f2" alt="AOTOS E3 电动滑板车白底主图" width="1800" height="1800" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">02 / 09 · URBAN MOBILITY</span><h3>AOTOS E3<br>Electric Scooter</h3><p>电动滑板车 · 从产品性能到城市通勤情境。</p><a href="complete-case.html?project=a02" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+                </article>
+                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="3 / 9，Shark Plus 泳池清洁机器人" data-slide inert aria-hidden="true">
+                  <a class="featured-carousel__image" href="complete-case.html?project=a03" aria-label="查看 Shark Plus 完整项目"><img src="assets/完整项目/a03-Shark plus/Main Image.webp?v=1eef8517848b" alt="Shark Plus 泳池清洁机器人白底主图" width="1600" height="1600" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">03 / 09 · POOL CLEANING</span><h3>Shark Plus</h3><p>泳池清洁机器人 · 产品结构与水下使用场景。</p><a href="complete-case.html?project=a03" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+                </article>
+                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="4 / 9，便携无绳电锯" data-slide inert aria-hidden="true">
+                  <a class="featured-carousel__image" href="complete-case.html?project=a04" aria-label="查看便携无绳电锯完整项目"><img src="assets/完整项目/a04-Cordless Mini Chainsaw/Main Image.webp?v=bbbfc3117752" alt="便携无绳电锯白底主图" width="1600" height="1600" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">04 / 09 · POWER TOOL</span><h3>Cordless<br>Mini Chainsaw</h3><p>便携无绳电锯 · 形态、操作与功能信息。</p><a href="complete-case.html?project=a04" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+                </article>
+                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="5 / 9，高蛋白火鸡面" data-slide inert aria-hidden="true">
+                  <a class="featured-carousel__image" href="complete-case.html?project=a05" aria-label="查看高蛋白火鸡面完整项目"><img src="assets/完整项目/a05-High Protein Instant Ramen-Spicy Fire Chicken/Main Image1.webp?v=897fdf8325e4" alt="高蛋白火鸡面白底主图" width="1600" height="1600" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">05 / 09 · FOOD & BEVERAGE</span><h3>High Protein<br>Instant Ramen</h3><p>高蛋白火鸡面 · 包装、风味与商品页面。</p><a href="complete-case.html?project=a05" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+                </article>
+                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="6 / 9，100W USB-C 充电器" data-slide inert aria-hidden="true">
+                  <a class="featured-carousel__image" href="complete-case.html?project=a06" aria-label="查看 100W USB-C 充电器完整项目"><img src="assets/完整项目/a06-100W 2 Ports USB-C Charger/Main Image.webp?v=b5a27ee5941b" alt="100W 双口 USB-C 充电器白底主图" width="1600" height="1600" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">06 / 09 · CONSUMER TECH</span><h3>100W USB-C<br>Charger</h3><p>双口充电器 · 紧凑产品的性能表达。</p><a href="complete-case.html?project=a06" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+                </article>
+                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="7 / 9，4.5QT 不锈钢空气炸锅" data-slide inert aria-hidden="true">
+                  <a class="featured-carousel__image" href="complete-case.html?project=a07" aria-label="查看 4.5QT 空气炸锅完整项目"><img src="assets/完整项目/a07-4.5QT Stainless Air fryer/Main Image.webp?v=2ae101e338c7" alt="4.5QT 不锈钢空气炸锅白底主图" width="1600" height="1600" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">07 / 09 · KITCHEN APPLIANCE</span><h3>4.5QT<br>Air Fryer</h3><p>不锈钢空气炸锅 · 产品细节与烹饪体验。</p><a href="complete-case.html?project=a07" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+                </article>
+                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="8 / 9，12.6QT 空气炸烤箱" data-slide inert aria-hidden="true">
+                  <a class="featured-carousel__image" href="complete-case.html?project=a08" aria-label="查看 12.6QT 空气炸烤箱完整项目"><img src="assets/完整项目/a08-12.6QT Air Fryer Oven/Main Image.webp?v=71040174203d" alt="12.6QT 空气炸烤箱白底主图" width="1500" height="1500" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">08 / 09 · KITCHEN APPLIANCE</span><h3>12.6QT<br>Air Fryer Oven</h3><p>空气炸烤箱 · 容量、功能与食物场景。</p><a href="complete-case.html?project=a08" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+                </article>
+                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="9 / 9，香氛浴室蒸汽片" data-slide inert aria-hidden="true">
+                  <a class="featured-carousel__image" href="complete-case.html?project=a09" aria-label="查看香氛浴室蒸汽片完整项目"><img src="assets/完整项目/a09-Shower Steamers/Main Image.webp?v=7a4d59c62bce" alt="香氛浴室蒸汽片白底主图" width="1600" height="1600" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">09 / 09 · WELLNESS</span><h3>Shower<br>Steamers</h3><p>香氛浴室蒸汽片 · 多香型包装与感官体验。</p><a href="complete-case.html?project=a09" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+                </article>
+              </div>
             </div>
-            <div class="work-body">
-              <span class="project-no">01</span>
-              <p class="case-type">E-commerce Visuals</p>
-              <h3>Amazon Listing Design</h3>
-              <p>Main image, selling point graphics, lifestyle scenes, comparison visuals, and complete listing image systems.</p>
-              <div class="tag-row"><span>Main image</span><span>Infographics</span><span>Listing suite</span></div>
-            </div>
-          </a>
-
-          <a class="work-card" href="project.html?case=aplus">
-            <div class="case-visual">
-              <img class="cover-media" src="media/set-10/img-0944.webp" alt="Amazon A+" loading="lazy" decoding="async" />
-            </div>
-            <div class="work-body">
-              <span class="project-no">02</span>
-              <p class="case-type">Detail Page</p>
-              <h3>Amazon A+</h3>
-              <p>A+ modules, brand storytelling, product benefit sections, comparison blocks, and detail page visual systems.</p>
-              <div class="tag-row"><span>A+ content</span><span>Brand story</span><span>Detail modules</span></div>
-            </div>
-          </a>
-
-          <a class="work-card" href="project.html?case=packaging">
-            <div class="case-visual">
-              <img class="cover-media" src="media/set-10/img-0945.webp" alt="Packaging Design" loading="lazy" decoding="async" />
-            </div>
-            <div class="work-body">
-              <span class="project-no">03</span>
-              <p class="case-type">Product Presentation</p>
-              <h3>Packaging Design</h3>
-              <p>Packaging structure visuals, label design, product box presentation, and e-commerce packaging mockups.</p>
-              <div class="tag-row"><span>Box design</span><span>Label system</span><span>Mockups</span></div>
-            </div>
-          </a>
-
-          <a class="work-card" href="project.html?case=identity">
-            <div class="case-visual case-visual-red">
-              <img class="cover-media cover-media-contain" src="media/set-10/img-0946.webp" alt="Brand Identity / VI" loading="lazy" decoding="async" />
-            </div>
-            <div class="work-body">
-              <span class="project-no">04</span>
-              <p class="case-type">Brand System</p>
-              <h3>Brand Identity / VI</h3>
-              <p>Logo direction, color system, typography, visual language, and brand guidelines for product lines.</p>
-              <div class="tag-row"><span>Logo</span><span>VI system</span><span>Guidelines</span></div>
-            </div>
-          </a>
-
-          <a class="work-card" href="project.html?case=motion">
-            <div class="case-visual">
-              <img class="cover-media" src="media/set-10/img-0947.webp" alt="3D / C4D Motion" loading="lazy" decoding="async" />
-            </div>
-            <div class="work-body">
-              <span class="project-no">05</span>
-              <p class="case-type">Motion & Render</p>
-              <h3>3D / C4D Motion</h3>
-              <p>3D product renders, motion frames, launch visuals, and C4D-style scenes for product storytelling.</p>
-              <div class="tag-row"><span>3D render</span><span>Motion</span><span>C4D scene</span></div>
-            </div>
-          </a>
-
-          <a class="work-card" href="project.html?case=ai">
-            <div class="case-visual">
-              <video class="cover-media" src="media/set-10/video-005.mp4" autoplay muted loop playsinline preload="metadata"></video>
-            </div>
-            <div class="work-body">
-              <span class="project-no">06</span>
-              <p class="case-type">Video Creation</p>
-              <h3>Product Videos / AI Video</h3>
-              <p>Product videos, AI-assisted short videos, motion concepts, and campaign-ready visual storytelling.</p>
-              <div class="tag-row"><span>Product video</span><span>AI video</span><span>Concept scenes</span></div>
-            </div>
-          </a>
+            <div class="featured-carousel__controls"><div class="featured-carousel__arrows"><button type="button" data-carousel-prev aria-label="上一个项目">←</button><button type="button" data-carousel-next aria-label="下一个项目">→</button></div><div class="featured-carousel__pagination" data-carousel-pagination aria-label="选择项目"></div><span class="featured-carousel__count" data-carousel-count>01 <i>/</i> 09</span></div>
+          </div>
         </div>
       </section>
 
-      <section class="about section-pad" id="about" aria-labelledby="about-title">
-        <figure class="about-visual">
-          <img src="media/set-10/img-0948.webp" alt="Herman portrait" loading="lazy" decoding="async" />
-          <figcaption>
-            <span>10 years visual design experience</span>
-            <strong>懂美学，更懂亚马逊的视觉设计师。</strong>
-          </figcaption>
-        </figure>
-        <div class="about-text">
-          <p class="section-kicker">About Herman</p>
-          <h2 id="about-title">懂美学，更懂亚马逊的视觉设计师。</h2>
-          <p class="about-lead">Herman brings brand aesthetics and Amazon conversion logic together for global e-commerce products.</p>
-          <p class="cn-copy">
-            拥有 10 年平面视觉设计沉淀，专注为出海品牌提供亚马逊全链路视觉服务。从 Logo、VI 建设到实体包装，再到高转化的 Listing 图片设计。我致力于将十年的专业美学与电商营销逻辑完美结合，不仅为你打造具有溢价感的品牌形象，更用视觉直击消费者痛点，提升点击率（CTR）与转化率（CVR）。
-          </p>
+      <section class="approach" id="approach" aria-labelledby="approach-title">
+        <div class="approach__inner">
+          <div class="approach__topline">
+            <p><span class="approach__signal" aria-hidden="true"></span> HOW I WORK / 03</p>
+            <span>FROM INSIGHT TO IMAGE</span>
+          </div>
+
+          <div class="approach__layout">
+            <div class="approach__copy">
+              <p class="approach__eyebrow">DESIGN THINKING / 设计判断</p>
+              <h2 id="approach-title">画面之前，<br /><span>先把问题想清楚。</span></h2>
+              <p class="approach__intro">我先拆解购买疑问，再选择场景、3D、AI 与信息设计的表达方式，让每张图完成明确的沟通任务。</p>
+
+              <div class="approach__steps" role="tablist" aria-label="视觉设计方法的三个步骤" aria-orientation="vertical">
+                <button class="approach__step is-active" type="button" role="tab" id="approach-tab-1" aria-controls="approach-panel-1" aria-selected="true" tabindex="0" data-approach-step="0">
+                  <span class="approach__step-no">01</span><span class="approach__step-text"><strong>识别购买疑问</strong><small>找出买家最先想确认的问题。</small></span><span class="approach__step-arrow" aria-hidden="true">↗</span>
+                </button>
+                <button class="approach__step" type="button" role="tab" id="approach-tab-2" aria-controls="approach-panel-2" aria-selected="false" tabindex="-1" data-approach-step="1">
+                  <span class="approach__step-no">02</span><span class="approach__step-text"><strong>选择视觉证据</strong><small>用结构、场景与图解给出清楚依据。</small></span><span class="approach__step-arrow" aria-hidden="true">↗</span>
+                </button>
+                <button class="approach__step" type="button" role="tab" id="approach-tab-3" aria-controls="approach-panel-3" aria-selected="false" tabindex="-1" data-approach-step="2">
+                  <span class="approach__step-no">03</span><span class="approach__step-text"><strong>建立连续叙事</strong><small>让每一屏信息都有自己的阅读任务。</small></span><span class="approach__step-arrow" aria-hidden="true">↗</span>
+                </button>
+              </div>
+
+              <a class="approach__link" href="#about">继续了解我 <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <div class="approach__visual" aria-label="视觉设计的三个思考步骤">
+              <div class="approach__visual-top"><span>THINK → DESIGN → COMMUNICATE</span><span data-approach-count>01 / 03</span></div>
+              <div class="approach__frame">
+                <div class="approach__panel is-active" role="tabpanel" id="approach-panel-1" aria-labelledby="approach-tab-1" aria-hidden="false" data-approach-panel>
+                  <span class="approach__panel-index" aria-hidden="true">01</span>
+                  <div class="approach__panel-content"><span class="approach__panel-kicker">THE QUESTION / 发现问题</span><h3>先问为什么，<br />再决定怎么画。</h3><p>产品是什么？适合谁？买家会犹豫什么？</p></div>
+                  <div class="approach__diagram approach__diagram--questions" aria-hidden="true"><span>产品</span><span>人群</span><span>顾虑</span></div>
+                  <div class="approach__panel-footer"><span>01 / INSIGHT</span><strong>把沟通目标定清楚</strong></div>
+                </div>
+                <div class="approach__panel" role="tabpanel" id="approach-panel-2" aria-labelledby="approach-tab-2" aria-hidden="true" data-approach-panel>
+                  <span class="approach__panel-index" aria-hidden="true">02</span>
+                  <div class="approach__panel-content"><span class="approach__panel-kicker">THE EVIDENCE / 选择证据</span><h3>让卖点，<br />有看得见的依据。</h3><p>根据产品特点，决定该用哪一种视觉语言。</p></div>
+                  <div class="approach__diagram approach__diagram--evidence" aria-hidden="true"><span>场景</span><span>3D 渲染</span><span>信息图解</span></div>
+                  <div class="approach__panel-footer"><span>02 / EXPRESSION</span><strong>选对表达方式</strong></div>
+                </div>
+                <div class="approach__panel" role="tabpanel" id="approach-panel-3" aria-labelledby="approach-tab-3" aria-hidden="true" data-approach-panel>
+                  <span class="approach__panel-index" aria-hidden="true">03</span>
+                  <div class="approach__panel-content"><span class="approach__panel-kicker">THE STORY / 组织叙事</span><h3>从第一眼，<br />到最后一次确认。</h3><p>让内容沿着买家的阅读路径层层展开。</p></div>
+                  <div class="approach__diagram approach__diagram--story" aria-hidden="true"><span>主图</span><span>卖点图</span><span>A+</span><span>品牌故事</span></div>
+                  <div class="approach__panel-footer"><span>03 / SYSTEM</span><strong>让每一屏各有任务</strong></div>
+                </div>
+              </div>
+              <p class="approach__visual-note">选择左侧步骤，查看我的设计判断。</p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
-        <p class="section-kicker">Contact</p>
-        <h2 id="contact-title">联系我，开始合作</h2>
-        <p>为全球电商产品打造高转化视觉内容。</p>
-        <div class="contact-actions">
-          <a class="button button-primary" href="tel:13923149120">电话/TEL：13923149120</a>
-          <span class="button button-secondary">微信/WeChat：HeiAI1026</span>
-          <a class="button button-secondary" href="mailto:hqcai1026@gmail.com">邮箱/E-mail：hqcai1026@gmail.com</a>
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about__inner">
+          <div class="about__topline">
+            <p><span class="about__signal" aria-hidden="true"></span> ABOUT / 04</p>
+            <span>THE PERSON BEHIND THE VISUALS</span>
+          </div>
+          <div class="about__layout">
+            <figure class="about-visual" aria-label="Herman QC 的 3D IP 形象">
+              <div class="about-visual__stage">
+                <span class="about-visual__ring" aria-hidden="true"></span>
+                <span class="about-visual__halo" aria-hidden="true"></span>
+                <span class="about-visual__label about-visual__label--top">HERMAN QC <i>●</i> VISUAL DESIGNER</span>
+                <img src="assets/about-herman-ip-action-v1.webp" alt="Herman QC 的 3D IP 形象向前迈步，双手操作紫色悬浮设计界面" width="1024" height="1536" loading="lazy" decoding="async" />
+                <span class="about-visual__label about-visual__label--side" aria-hidden="true">CREATE WITH INTENTION / QC—04</span>
+              </div>
+              <figcaption><span>VISUAL IDENTITY / 视觉身份</span><strong>让角色成为作品背后的识别符号。</strong></figcaption>
+            </figure>
+            <div class="about-text">
+              <p class="about-text__eyebrow">MEET HERMAN QC / 关于我</p>
+              <h2 id="about-title">从品牌识别，<br /><span>到商品被理解。</span></h2>
+              <p class="about-text__lead">十年视觉设计经验，现专注跨境电商的品牌与商品视觉。</p>
+              <p class="about-text__intro">我把设计、3D 与 AI 放在同一条创作流程里，从构建产品画面到讲清购买理由，让视觉从第一眼延续到完整的品牌体验。</p>
+              <div class="about-text__capabilities" aria-label="我的工作内容">
+                <div><span>01 / 画面构建</span><p>3D 渲染 · AI 场景生成 · 产品合成修图</p></div>
+                <div><span>02 / 信息表达</span><p>信息图解 · 英文文案排版</p></div>
+                <div><span>03 / 体系延展</span><p>移动端适配 · 品牌故事</p></div>
+              </div>
+              <a class="about-text__link" href="#contact">聊聊你的项目 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact__inner">
+          <div class="contact__topline">
+            <p><span class="contact__signal" aria-hidden="true"></span> CONTACT / 05</p>
+            <span>YOUR NEXT PROJECT STARTS HERE</span>
+          </div>
+          <div class="contact__content">
+            <span class="contact__orbit" aria-hidden="true"></span>
+            <p class="contact__eyebrow">HERMAN QC / LET'S CREATE</p>
+            <h2 id="contact-title">下一个好画面，<br /><span>从一次交流开始。</span></h2>
+            <p class="contact__intro">告诉我你的产品、目标市场，以及目前最难表达的卖点。<br />我们一起找到让它被看见、也被看懂的方式。</p>
+            <div class="contact__actions" aria-label="联系方式">
+              <a class="contact__card contact__card--primary" href="mailto:hqc_0086@163.com?subject=项目合作咨询">
+                <span class="contact__card-kicker">01 / EMAIL</span>
+                <strong>hqc_0086@163.com</strong>
+                <span class="contact__card-meta">发送项目需求 <b aria-hidden="true">↗</b></span>
+              </a>
+              <button class="contact__card" type="button" data-copy-wechat aria-label="复制微信号 HeiAI1026">
+                <span class="contact__card-kicker">02 / WECHAT</span>
+                <strong>HeiAI1026</strong>
+                <span class="contact__card-meta" data-copy-feedback aria-live="polite">点击复制微信号 <b aria-hidden="true">↗</b></span>
+              </button>
+              <a class="contact__card" href="tel:18883690460">
+                <span class="contact__card-kicker">03 / PHONE</span>
+                <strong>188 8369 0460</strong>
+                <span class="contact__card-meta">直接拨打电话 <b aria-hidden="true">↗</b></span>
+              </a>
+            </div>
+            <p class="contact__closing">BRAND IDENTITY <i>·</i> PRODUCT VISUALS <i>·</i> 3D + AI</p>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>Herman | Global E-commerce Visual Design</p>
+      <p>Herman QC | Global E-commerce Visual Design</p>
       <a href="#top">Back to top</a>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=5"></script>
   </body>
 </html>
