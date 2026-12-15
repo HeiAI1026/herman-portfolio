@@ -100,18 +100,18 @@ function mediaMarkup(item, extraClass = "") {
   const url = assetUrl(source);
 
   if (item.video || isVideo(source)) {
-    return `<video class="detail-media ${extraClass}" src="${url}" autoplay muted loop playsinline controls></video>`;
+    return `<video class="detail-media ${extraClass}" src="${url}" poster="${url.replace(/\.mp4$/i, ".webp")}" muted loop playsinline controls preload="none" aria-label="产品视频精选"></video>`;
   }
 
   const contain = item.contain ? "detail-media-contain" : "";
-  return `<img class="detail-media ${contain} ${extraClass}" src="${url}" alt="" loading="lazy" decoding="async" />`;
+  return `<img class="detail-media ${contain} ${extraClass}" src="${url}" alt="${escapeHtml(item.title)} 作品精选" loading="lazy" decoding="async" />`;
 }
 
-function assetTile(path, isFeatured = false) {
+function assetTile(path, isFeatured, label) {
   const className = isFeatured ? "asset-tile asset-tile-featured" : "asset-tile";
   const media = isVideo(path)
-    ? `<video src="${assetUrl(path)}" autoplay muted loop playsinline controls></video>`
-    : `<img src="${assetUrl(path)}" alt="" loading="lazy" decoding="async" />`;
+    ? `<video src="${assetUrl(path)}" poster="${assetUrl(path.replace(/\.mp4$/i, ".webp"))}" preload="none" muted loop playsinline controls aria-label="${escapeHtml(label)}"></video>`
+    : `<img src="${assetUrl(path)}" alt="${escapeHtml(label)}" loading="lazy" decoding="async" />`;
 
   return `<figure class="${className}">${media}</figure>`;
 }
@@ -240,7 +240,7 @@ function renderAplusItem(item, index) {
   if (item.items.length === 1) {
     return `
       <figure class="aplus-module">
-        <img src="${assetUrl(item.items[0])}" alt="" loading="${index < 2 ? "eager" : "lazy"}" decoding="async" />
+        <img src="${assetUrl(item.items[0])}" alt="A+ 模块 ${index + 1}" loading="${index < 2 ? "eager" : "lazy"}" decoding="async" />
       </figure>
     `;
   }
@@ -346,7 +346,7 @@ function renderGallery(groups) {
   return groups
     .map((group, groupIndex) => {
       const items = group.items || [];
-      const visibleItems = items.map((item, itemIndex) => assetTile(item, groupIndex === 0 && itemIndex === 0)).join("");
+      const visibleItems = items.map((item, itemIndex) => assetTile(item, groupIndex === 0 && itemIndex === 0, `${group.name} · ${project.title} 作品 ${itemIndex + 1}`)).join("");
 
       return `
         <section class="asset-group" id="project-${String(groupIndex + 1).padStart(3, "0")}">
@@ -363,6 +363,7 @@ function renderGallery(groups) {
     .join("");
 }
 
+document.querySelector('meta[name="description"]').content = project.description;
 document.title = `${project.title} | Herman QC`;
 document.querySelector("[data-project-number]").textContent = project.number;
 document.querySelector("[data-project-type]").textContent = project.type;
@@ -393,3 +394,27 @@ if (/^#project-\d{3}$/.test(window.location.hash)) {
 const nextLink = document.querySelector("[data-next-project]");
 nextLink.href = `project.html?case=${project.next}`;
 nextLink.querySelector("strong").textContent = next.title;
+
+
+if (key === 'ai') {
+  const lead = document.querySelector('[data-project-media] video');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let preview = !motion.matches && !navigator.connection?.saveData;
+  const observer = new IntersectionObserver(entries => {
+    for (const {target, isIntersecting} of entries) {
+      if (!isIntersecting) target.pause();
+      else if (target === lead && preview) {
+        preview = false;
+        target.play().catch(() => {});
+      }
+    }
+  });
+  document.querySelectorAll('main video').forEach(video => {
+    observer.observe(video);
+    video.addEventListener('play', () => {
+      document.querySelectorAll('main video').forEach(other => {
+        if (other !== video) other.pause();
+      });
+    });
+  });
+}

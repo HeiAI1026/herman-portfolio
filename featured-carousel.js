@@ -9,6 +9,15 @@
   const pagination = carousel.querySelector("[data-carousel-pagination]");
   const count = carousel.querySelector("[data-carousel-count]");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const toggle = carousel.querySelector('[data-pause]');
+  let paused = false;
+  toggle.hidden = reducedMotion.matches;
+  toggle.addEventListener('click', () => {
+    paused = !paused;
+    toggle.textContent = paused ? '继续轮播' : '暂停轮播';
+    restart();
+  });
+  reducedMotion.addEventListener('change', () => { toggle.hidden = reducedMotion.matches; });
   let current = 0;
   let timer = 0;
   let isInView = false;
@@ -27,6 +36,7 @@
       dot.setAttribute("aria-current", String(index === current));
     });
     count.innerHTML = `${String(current + 1).padStart(2, "0")} <i>/</i> ${String(slides.length).padStart(2, "0")}`;
+    if (!isInView) return;
     const image = slides[(current + 1) % slides.length].querySelector("img");
     if (image) image.loading = "eager";
   }
@@ -44,7 +54,7 @@
 
   function restart() {
     stop();
-    if (reducedMotion.matches || !isInView || isInteracting || document.hidden) return;
+    if (paused || reducedMotion.matches || !isInView || isInteracting || document.hidden) return;
     timer = window.setInterval(() => goTo(current + 1), 7500);
   }
 

@@ -11,7 +11,7 @@
   const number = id.slice(1);
   document.body.dataset.project = id;
   document.documentElement.style.setProperty('--accent',p.colors[0]);
-  document.title = `${p.title} 设计案例 | Herman QC`;
+  document.title = `${p.name} · Amazon Listing 与 A+ 设计 | Herman QC`;
   document.querySelector('meta[name="description"]').content = p.summary;
   const text = (selector,value) => { document.querySelector(selector).textContent = value; };
   const url = file => `${encodeURI(file).replaceAll('#','%23')}?v=${a.revision}`;
@@ -28,11 +28,12 @@
   const fields={'context-title':'contextTitle',context:'context',challenge:'challenge',approach:'approach','listing-title':'listingTitle','listing-text':'listingText','aplus-title':'aplusTitle','aplus-text':'aplusText','story-title':'storyTitle',story:'story',craft:'craft',result:'result'};
   for(const [key,field] of Object.entries(fields))text(`[data-${key}]`,p[field]);
   text('[data-count]',`1 张主图 / ${a.listing.length} 张卖点图 / ${a.aplus.length} 张 A+`);
+  text('[data-brief]',`视觉设计师 · 1 张主图 / ${a.listing.length} 张卖点图 / ${a.aplus.length} 张 A+`);
   text('[data-delivery]',`本页呈现 1 张商品主图、${a.listing.length} 张 Listing 卖点图与 ${a.aplus.length} 张 A+ 内容。`);
   text('[data-listing-count]',`${String(a.listing.length).padStart(2,'0')} IMAGES / 完整画幅`);
   const aplusModules = window.AplusVariants.group(a.aplus);
   text('[data-aplus-count]',`COMPLETE A+ SERIES / ${aplusModules.length} 个模块 · ${a.aplus.length} 张画面`);
-  setImage(document.querySelector('[data-main]'),a.main,`${p.name}完整白底主图`);
+  setImage(document.querySelector('[data-main]'),a.aplus[0],`${p.name} A+ 开篇视觉`);
   setImage(document.querySelector('[data-main-study]'),a.main,`${p.name}产品与配件主图`);
   text('[data-main-size]',`${a.dimensions[a.main].join(' × ')} / PRODUCT VIEW`);
   setImage(document.querySelector('[data-focus]'),a.listing[p.focus],`${p.name} — ${p.labels[p.focus]}`);
@@ -56,7 +57,7 @@
 
   async function loadE3Case() {
     try {
-      const response = await fetch('case-views/a02.html');
+      const response = await fetch('case-views/a02.html?v=1215');
       if (!response.ok) throw new Error(`E3 case view: ${response.status}`);
       const view = new DOMParser().parseFromString(await response.text(), 'text/html');
       const stylesheet = document.createElement('link');

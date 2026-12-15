@@ -57,8 +57,8 @@ if (hero && window.matchMedia("(hover: hover) and (prefers-reduced-motion: no-pr
       hero.style.setProperty("--character-x", `${(x * 14).toFixed(1)}px`);
       hero.style.setProperty("--character-turn", `${(-x * 4).toFixed(2)}deg`);
       hero.style.setProperty("--character-tilt", `${(x * 0.7).toFixed(2)}deg`);
-      const compact = window.innerWidth <= 680;
-      hero.style.setProperty("--tools-x", `${(x * (compact ? 12 : 34)).toFixed(1)}px`);
+      const compact = window.innerWidth <= 900;
+      hero.style.setProperty("--tools-x", `${(x * (compact ? 8 : 18)).toFixed(1)}px`);
       hero.style.setProperty("--tools-y", `${(y * (compact ? 8 : 20)).toFixed(1)}px`);
       frame = 0;
     });
@@ -78,31 +78,32 @@ if (hero && window.matchMedia("(hover: hover) and (prefers-reduced-motion: no-pr
 if (heroStage && orbitLine && orbitLineFront) {
   const orbitPathsBack = orbitLine.querySelectorAll("path");
   const orbitPathsFront = orbitLineFront.querySelectorAll("path");
-  const orbitIcons = ["ps", "ai", "c4d"].map((name) => heroStage.querySelector(`.hero-tool--${name}`));
+  const orbitIcons = ["ps", "ai", "c4d", "aigc", "pr"].map((name) => heroStage.querySelector(`.hero-tool--${name}`));
   const orbitTools = heroStage.querySelector(".hero-tools");
   const orbitToolsBack = heroStage.querySelector(".hero-tools-back");
 
   if (orbitTools && orbitToolsBack && orbitIcons.every(Boolean)) {
-    const startingAngles = [-145, -25, 95].map((angle) => angle * Math.PI / 180);
+    const startingAngles = [-135, -63, 9, 81, 153].map((angle) => angle * Math.PI / 180);
     const fullTurn = Math.PI * 2;
-    const orbitDuration = 42000;
+    const orbitDuration = 34000;
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const startedAt = performance.now();
+    let elapsed = 0, previous = 0;
     let geometry;
     let orbitFrame = 0;
 
     function placeIcons(now) {
       if (!geometry) return;
-      const angleShift = reducedMotion ? 0 : (now - startedAt) / orbitDuration * fullTurn;
+      const angleShift = reducedMotion ? 0 : elapsed / orbitDuration * fullTurn;
       orbitIcons.forEach((icon, index) => {
         const angle = startingAngles[index] + angleShift;
         const depth = Math.sin(angle);
         const layer = depth < 0 ? orbitToolsBack : orbitTools;
         if (icon.parentElement !== layer) layer.appendChild(icon);
-        icon.style.left = `${geometry.cx + geometry.rx * Math.cos(angle)}px`;
-        icon.style.top = `${geometry.cy + geometry.tilt * Math.cos(angle) + geometry.ry * depth}px`;
-        icon.style.scale = (0.88 + (depth + 1) * .11).toFixed(3);
-        icon.style.opacity = (0.72 + (depth + 1) * .14).toFixed(3);
+        const x = geometry.cx + geometry.rx * Math.cos(angle);
+        const y = geometry.cy + geometry.tilt * Math.cos(angle) + geometry.ry * depth;
+        const scale = .91 + depth * .16;
+        icon.style.transform = `translate3d(${x}px,${y}px,0) scale(${scale}) rotate(${-9 * Math.cos(angle)}deg)`;
+        icon.style.opacity = (.82 + depth * .18).toFixed(3);
       });
     }
 
@@ -122,17 +123,17 @@ if (heroStage && orbitLine && orbitLineFront) {
       const stage = heroStage.getBoundingClientRect();
       if (!stage.width || !stage.height) return;
 
-      const narrow = window.innerWidth <= 680;
+      const narrow = window.innerWidth <= 900;
       const iconRadius = Math.max(...orbitIcons.map((icon) => icon.offsetWidth)) / 2;
-      const pointerRange = narrow ? 12 : 34;
+      const pointerRange = narrow ? 8 : 18;
       const safeLeft = iconRadius * 1.12 + pointerRange + 12;
       const safeRight = document.documentElement.clientWidth - safeLeft;
       const cx = stage.width * .715;
       const centerOnScreen = stage.left + cx;
       const rx = Math.max(34, Math.min(stage.width * (narrow ? .25 : .26), centerOnScreen - safeLeft, safeRight - centerOnScreen));
-      const cy = stage.height * (narrow ? .52 : .55);
-      const ry = stage.height * (narrow ? .155 : .17);
-      geometry = { cx, cy, rx, ry, tilt: -rx * .11 };
+      const cy = stage.height * (narrow ? .56 : .57);
+      const ry = stage.height * (narrow ? .14 : .15);
+      geometry = { cx, cy, rx, ry, tilt: -rx * .16 };
 
       orbitLine.setAttribute("viewBox", `0 0 ${stage.width} ${stage.height}`);
       orbitLineFront.setAttribute("viewBox", `0 0 ${stage.width} ${stage.height}`);
@@ -146,6 +147,8 @@ if (heroStage && orbitLine && orbitLineFront) {
     }
 
     function animateOrbit(now) {
+      if (previous) elapsed += Math.min(now - previous, 50);
+      previous = now;
       placeIcons(now);
       orbitFrame = window.requestAnimationFrame(animateOrbit);
     }

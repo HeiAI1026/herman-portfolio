@@ -248,7 +248,7 @@
   bottom: auto;
   left: 0;
   translate: -50% -50%;
-  animation: toolTilt var(--float-time) ease-in-out infinite;
+  animation: none;
 }
 
 .hero-tool::after {
@@ -415,7 +415,7 @@
   padding-top: 20px;
   border-top: 1px solid rgba(203, 174, 237, .27);
 }
-.hero-disciplines > div { min-width: 0; }
+.hero-disciplines > a { min-width: 0; }
 .hero-disciplines span {
   display: block;
   margin-bottom: 9px;
@@ -650,4 +650,41 @@
   .hero-explore,
   .hero-contact,
   .hero-explore-icon { transition: none; }
+}
+
+
+.hero-tool--aigc {
+  --tool-line: #6af9d6aa; --tool-ink: #95ffe3;
+  --tool-bg: linear-gradient(145deg,#144745,#061f29);
+  --tool-glow: #4dfada4d;
+  top: 52%; left: 49%; font-size: clamp(16px,1.4vw,22px); letter-spacing: -.04em;
+}
+.hero-tool--pr {
+  --tool-line: #ad99ffab; --tool-ink: #c0acff;
+  --tool-bg: linear-gradient(145deg,#37238b,#100943);
+  --tool-glow: #975dff70;
+  top: 54%; right: 6%;
+}
+.hero-tool {width:clamp(52px,5vw,74px);height:clamp(52px,5vw,74px);border-radius:24%}
+.hero-tool--c4d span {font-size:clamp(17px,1.65vw,24px)}
+.hero-orbit-line--front .hero-orbit-line__core {stroke-width:2.4;opacity:.84}
+.hero-orbit-line--front .hero-orbit-line__halo {opacity:.36}
+.hero-disciplines a {text-decoration:none}
+.hero-disciplines strong::after {content:" ↗";font-size:.78em;color:#c994ff}
+.hero-disciplines a:hover strong {color:#d3adff}
+@media(min-width:901px){
+  .hero-figure-stage {width:min(123svh,78vw,1500px);height:auto;aspect-ratio:1.5}
+  .hero-intro {width:min(49vw,730px)}
+  .hero-statement {font-size:clamp(46px,6.1vw,105px)}
+}
+@media(max-width:900px){
+  .hero-immersive {--figure-h:clamp(305px,87vw,430px);min-height:0}
+  .hero-figure-stage {top:50px;right:calc(50% - var(--figure-h) * .4275);height:var(--figure-h);width:calc(var(--figure-h) * 1.5)}
+  .hero-backdrop {height:calc(var(--figure-h) + 78px);mask-image:linear-gradient(black 70%,transparent)}
+  .hero-layout {justify-content:flex-start;min-height:100svh;padding-top:calc(var(--figure-h) + 65px)}
+  .hero-tool {width:44px;height:44px;font-size:19px}
+  .hero-tool--aigc {font-size:13px}
+  .hero-tool--c4d span {font-size:15px}
+  .hero-disciplines small {color:#c5bacc}
+  .hero-eyebrow {margin-bottom:12px}
 }

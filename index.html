@@ -9,17 +9,19 @@
       content="Herman QC 是一名 AI 电商视觉系统设计师，结合品牌设计、Amazon Listing / A+、3D 与 AI，让跨境电商产品卖点更清晰，让多 SKU 内容更统一、更高效。"
     />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="hero-ip.css?v=2" />
-    <link rel="stylesheet" href="featured-work.css?v=3" />
+    <link rel="stylesheet" href="hero-ip.css?v=1215" />
+    <link rel="stylesheet" href="featured-work.css?v=1215" />
     <link rel="stylesheet" href="approach.css?v=8" />
     <link rel="stylesheet" href="site-nav.css?v=3" />
     <link rel="stylesheet" href="header-align.css?v=4" />
     <script src="assets-manifest.js" defer></script>
     <script src="project-groups.js" defer></script>
-    <script src="featured-carousel.js" defer></script>
+    <script src="featured-carousel.js?v=1215" defer></script>
     <script src="approach.js?v=3" defer></script>
     <script src="site-nav.js?v=3" defer></script>
-  </head>
+  <meta property="og:title" content="Herman QC | AI 电商视觉系统设计师">
+<meta property="og:image" content="https://heqianchuan.cn/assets/optimized/amazon-aplus.webp">
+</head>
   <body class="home-page">
     <header class="site-header" data-header>
       <a class="brand" href="#top" aria-label="Herman QC，返回首页">Herman QC</a>
@@ -76,6 +78,8 @@
               <path class="hero-orbit-line__spark" pathLength="1000" />
             </svg>
             <div class="hero-tools">
+              <span class="hero-tool hero-tool--aigc"><span>AIGC</span></span>
+              <span class="hero-tool hero-tool--pr"><span>Pr</span></span>
               <span class="hero-tool hero-tool--ps"><span>Ps</span></span>
               <span class="hero-tool hero-tool--ai"><span>Ai</span></span>
               <span class="hero-tool hero-tool--c4d"><span>C4D</span></span>
@@ -87,17 +91,17 @@
           <div class="hero-intro">
             <p class="hero-eyebrow"><span class="hero-eyebrow-line"></span> HERMAN QC <span class="hero-eyebrow-divider">/</span> AI COMMERCE VISUAL DESIGNER</p>
             <h1 class="hero-statement" id="hero-title">让产品被看见，<br /><span>也被看懂。</span></h1>
-            <p class="hero-positioning">我是 Herman QC，专注跨境电商的品牌与商品视觉。<br class="desktop-break" />我用设计、3D 与 AI，将复杂卖点转化为清晰、一致、可扩展的视觉系统。</p>
+            <p class="hero-positioning">我是 Herman QC，有十年视觉设计经验。<br class="desktop-break">专注跨境电商，用 3D 和 AI 呈现产品卖点与品牌故事。</p>
             <div class="hero-immersive-actions" aria-label="首屏操作">
               <a class="hero-explore" href="#featured"><span class="hero-explore-icon" aria-hidden="true">↗</span><span>探索作品</span></a>
               <a class="hero-contact" href="#contact">聊聊合作 <span aria-hidden="true">↗</span></a>
             </div>
             <div class="hero-disciplines" aria-label="核心领域">
-              <div><span>01</span><strong>品牌 VI</strong><small>BRAND IDENTITY</small></div>
-              <div><span>02</span><strong>产品包装</strong><small>PRODUCT PACKAGING</small></div>
-              <div><span>03</span><strong>产品视觉</strong><small>PRODUCT VISUALS</small></div>
-              <div><span>04</span><strong>3D 动态</strong><small>3D MOTION</small></div>
-              <div><span>05</span><strong>AIGC</strong><small>AI 生成内容 / GENERATED CONTENT</small></div>
+              <a href="project.html?case=identity"><span>01</span><strong>品牌 VI</strong><small>BRAND IDENTITY</small></a>
+              <a href="project.html?case=packaging"><span>02</span><strong>产品包装</strong><small>PRODUCT PACKAGING</small></a>
+              <a href="project.html?case=listing"><span>03</span><strong>产品视觉</strong><small>PRODUCT VISUALS</small></a>
+              <a href="project.html?case=motion"><span>04</span><strong>3D 视觉</strong><small>3D VISUALS</small></a>
+              <a href="project.html?case=ai"><span>05</span><strong>AIGC</strong><small>AI VIDEO</small></a>
             </div>
           </div>
           <div class="hero-bottomline" aria-hidden="true">
@@ -109,57 +113,42 @@
 
       <section class="featured-work" id="featured" aria-labelledby="featured-title">
         <div class="featured-work__inner">
-          <div class="featured-work__topline">
-            <p><span class="featured-work__signal" aria-hidden="true"></span> COMPLETE PROJECTS / 01—09</p>
-            <span>AMAZON VISUAL STORYTELLING</span>
-          </div>
           <div class="featured-work__heading">
-            <div><p class="featured-work__eyebrow">WORK / 完整项目</p><h2 id="featured-title">让每个卖点，<span>都有自己的画面。</span></h2></div>
-            <p>面对不同品类，我用场景、渲染与信息设计，找到各自的表达方式。</p>
+            <h2 id="featured-title">精选<span>项目</span></h2>
+            <a class="work-jump" href="#projects">全部 09 个项目 ↓</a>
           </div>
-          <div class="featured-carousel" role="region" aria-roledescription="carousel" aria-label="九个完整项目" tabindex="0" data-carousel>
+          <div class="featured-carousel" role="region" aria-roledescription="carousel" aria-label="三个精选项目" tabindex="0" data-carousel>
             <div class="featured-carousel__viewport">
               <div class="featured-carousel__track" data-carousel-track>
-                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="1 / 9，三合一饮水机" data-slide>
-                  <a class="featured-carousel__image" href="complete-case.html?project=a01" aria-label="查看三合一饮水机完整项目"><img src="assets/完整项目/a01-3-in-1 Water Dispenser/Main Image1.webp?v=3925e3b92f68" alt="三合一饮水机白底主图" width="1600" height="1600" loading="eager" fetchpriority="high"></a>
-                  <div class="featured-carousel__copy"><span class="featured-carousel__number">01 / 09 · KITCHEN APPLIANCE</span><h3>3-in-1<br>Water Dispenser</h3><p>三合一饮水机 · 产品主图、Listing 与高级 A+。</p><a href="complete-case.html?project=a01" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="1 / 3，三合一饮水机" data-slide>
+                  <a class="featured-carousel__image" href="complete-case.html?project=a01" aria-label="查看三合一饮水机完整项目"><img src="assets/完整项目/a01-3-in-1 Water Dispenser/LP1.webp" alt="三合一饮水机卖点设计" width="1600" height="1600" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">01 / 03 · KITCHEN APPLIANCE</span><h3>3-in-1<br>Water Dispenser</h3><p>饮水、制冰、咖啡，一张图看懂三种用途。</p><a href="complete-case.html?project=a01" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
                 </article>
-                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="2 / 9，AOTOS E3 电动滑板车" data-slide inert aria-hidden="true">
-                  <a class="featured-carousel__image" href="complete-case.html?project=a02" aria-label="查看 AOTOS E3 完整项目"><img src="assets/完整项目/a02-Electric Scooter E3/Main Image.webp?v=ccdd2fae76f2" alt="AOTOS E3 电动滑板车白底主图" width="1800" height="1800" loading="lazy"></a>
-                  <div class="featured-carousel__copy"><span class="featured-carousel__number">02 / 09 · URBAN MOBILITY</span><h3>AOTOS E3<br>Electric Scooter</h3><p>电动滑板车 · 从产品性能到城市通勤情境。</p><a href="complete-case.html?project=a02" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+<article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="2 / 3，AOTOS E3 电动滑板车" data-slide inert aria-hidden="true">
+                  <a class="featured-carousel__image" href="complete-case.html?project=a02" aria-label="查看 AOTOS E3 完整项目"><img src="assets/完整项目/a02-Electric Scooter E3/LP1.webp" alt="AOTOS E3 电动滑板车卖点设计" width="1440" height="1800" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">02 / 03 · URBAN MOBILITY</span><h3>AOTOS E3<br>Electric Scooter</h3><p>电动滑板车 · 从产品性能到城市通勤情境。</p><a href="complete-case.html?project=a02" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
                 </article>
-                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="3 / 9，Shark Plus 泳池清洁机器人" data-slide inert aria-hidden="true">
-                  <a class="featured-carousel__image" href="complete-case.html?project=a03" aria-label="查看 Shark Plus 完整项目"><img src="assets/完整项目/a03-Shark plus/Main Image.webp?v=1eef8517848b" alt="Shark Plus 泳池清洁机器人白底主图" width="1600" height="1600" loading="lazy"></a>
-                  <div class="featured-carousel__copy"><span class="featured-carousel__number">03 / 09 · POOL CLEANING</span><h3>Shark Plus</h3><p>泳池清洁机器人 · 产品结构与水下使用场景。</p><a href="complete-case.html?project=a03" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
-                </article>
-                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="4 / 9，便携无绳电锯" data-slide inert aria-hidden="true">
-                  <a class="featured-carousel__image" href="complete-case.html?project=a04" aria-label="查看便携无绳电锯完整项目"><img src="assets/完整项目/a04-Cordless Mini Chainsaw/Main Image.webp?v=bbbfc3117752" alt="便携无绳电锯白底主图" width="1600" height="1600" loading="lazy"></a>
-                  <div class="featured-carousel__copy"><span class="featured-carousel__number">04 / 09 · POWER TOOL</span><h3>Cordless<br>Mini Chainsaw</h3><p>便携无绳电锯 · 形态、操作与功能信息。</p><a href="complete-case.html?project=a04" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
-                </article>
-                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="5 / 9，高蛋白火鸡面" data-slide inert aria-hidden="true">
-                  <a class="featured-carousel__image" href="complete-case.html?project=a05" aria-label="查看高蛋白火鸡面完整项目"><img src="assets/完整项目/a05-High Protein Instant Ramen-Spicy Fire Chicken/Main Image1.webp?v=897fdf8325e4" alt="高蛋白火鸡面白底主图" width="1600" height="1600" loading="lazy"></a>
-                  <div class="featured-carousel__copy"><span class="featured-carousel__number">05 / 09 · FOOD & BEVERAGE</span><h3>High Protein<br>Instant Ramen</h3><p>高蛋白火鸡面 · 包装、风味与商品页面。</p><a href="complete-case.html?project=a05" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
-                </article>
-                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="6 / 9，100W USB-C 充电器" data-slide inert aria-hidden="true">
-                  <a class="featured-carousel__image" href="complete-case.html?project=a06" aria-label="查看 100W USB-C 充电器完整项目"><img src="assets/完整项目/a06-100W 2 Ports USB-C Charger/Main Image.webp?v=b5a27ee5941b" alt="100W 双口 USB-C 充电器白底主图" width="1600" height="1600" loading="lazy"></a>
-                  <div class="featured-carousel__copy"><span class="featured-carousel__number">06 / 09 · CONSUMER TECH</span><h3>100W USB-C<br>Charger</h3><p>双口充电器 · 紧凑产品的性能表达。</p><a href="complete-case.html?project=a06" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
-                </article>
-                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="7 / 9，4.5QT 不锈钢空气炸锅" data-slide inert aria-hidden="true">
-                  <a class="featured-carousel__image" href="complete-case.html?project=a07" aria-label="查看 4.5QT 空气炸锅完整项目"><img src="assets/完整项目/a07-4.5QT Stainless Air fryer/Main Image.webp?v=2ae101e338c7" alt="4.5QT 不锈钢空气炸锅白底主图" width="1600" height="1600" loading="lazy"></a>
-                  <div class="featured-carousel__copy"><span class="featured-carousel__number">07 / 09 · KITCHEN APPLIANCE</span><h3>4.5QT<br>Air Fryer</h3><p>不锈钢空气炸锅 · 产品细节与烹饪体验。</p><a href="complete-case.html?project=a07" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
-                </article>
-                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="8 / 9，12.6QT 空气炸烤箱" data-slide inert aria-hidden="true">
-                  <a class="featured-carousel__image" href="complete-case.html?project=a08" aria-label="查看 12.6QT 空气炸烤箱完整项目"><img src="assets/完整项目/a08-12.6QT Air Fryer Oven/Main Image.webp?v=71040174203d" alt="12.6QT 空气炸烤箱白底主图" width="1500" height="1500" loading="lazy"></a>
-                  <div class="featured-carousel__copy"><span class="featured-carousel__number">08 / 09 · KITCHEN APPLIANCE</span><h3>12.6QT<br>Air Fryer Oven</h3><p>空气炸烤箱 · 容量、功能与食物场景。</p><a href="complete-case.html?project=a08" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
-                </article>
-                <article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="9 / 9，香氛浴室蒸汽片" data-slide inert aria-hidden="true">
-                  <a class="featured-carousel__image" href="complete-case.html?project=a09" aria-label="查看香氛浴室蒸汽片完整项目"><img src="assets/完整项目/a09-Shower Steamers/Main Image.webp?v=7a4d59c62bce" alt="香氛浴室蒸汽片白底主图" width="1600" height="1600" loading="lazy"></a>
-                  <div class="featured-carousel__copy"><span class="featured-carousel__number">09 / 09 · WELLNESS</span><h3>Shower<br>Steamers</h3><p>香氛浴室蒸汽片 · 多香型包装与感官体验。</p><a href="complete-case.html?project=a09" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
+<article class="featured-carousel__slide" role="group" aria-roledescription="slide" aria-label="3 / 3，高蛋白火鸡面" data-slide inert aria-hidden="true">
+                  <a class="featured-carousel__image" href="complete-case.html?project=a05" aria-label="查看高蛋白火鸡面完整项目"><img src="assets/完整项目/a05-High Protein Instant Ramen-Spicy Fire Chicken/LP3.webp" alt="高蛋白火鸡面卖点设计" width="1600" height="1600" loading="lazy"></a>
+                  <div class="featured-carousel__copy"><span class="featured-carousel__number">03 / 03 · FOOD & BEVERAGE</span><h3>High Protein<br>Instant Ramen</h3><p>高蛋白火鸡面 · 包装、风味与商品页面。</p><a href="complete-case.html?project=a05" class="featured-carousel__link">查看完整项目 <span aria-hidden="true">↗</span></a></div>
                 </article>
               </div>
             </div>
-            <div class="featured-carousel__controls"><div class="featured-carousel__arrows"><button type="button" data-carousel-prev aria-label="上一个项目">←</button><button type="button" data-carousel-next aria-label="下一个项目">→</button></div><div class="featured-carousel__pagination" data-carousel-pagination aria-label="选择项目"></div><span class="featured-carousel__count" data-carousel-count>01 <i>/</i> 09</span></div>
+            <div class="featured-carousel__controls"><div class="featured-carousel__arrows"><button type="button" data-carousel-prev aria-label="上一个项目">←</button><button type="button" data-carousel-next aria-label="下一个项目">→</button></div><button type="button" data-pause>暂停轮播</button><div class="featured-carousel__pagination" data-carousel-pagination aria-label="选择项目"></div><span class="featured-carousel__count" data-carousel-count>01 <i>/</i> 03</span></div>
           </div>
+          <section id="projects" aria-label="全部项目">
+            <h2>全部项目 <small>/ 09</small></h2>
+            <div class="work-grid"><a class="work-card-link" href="complete-case.html?project=a01"><img loading="lazy" decoding="async" src="assets/完整项目/a01-3-in-1 Water Dispenser/LP1.webp" width="1600" height="1600" alt=""><strong>三合一饮水机</strong><small>01　/　Listing · A+</small></a>
+<a class="work-card-link" href="complete-case.html?project=a02"><img loading="lazy" decoding="async" src="assets/完整项目/a02-Electric Scooter E3/LP1.webp" width="1440" height="1800" alt=""><strong>AOTOS E3 电动滑板车</strong><small>02　/　Listing · A+</small></a>
+<a class="work-card-link" href="complete-case.html?project=a03"><img loading="lazy" decoding="async" src="assets/完整项目/a03-Shark plus/LP1.webp" width="1600" height="1600" alt=""><strong>Shark Plus 泳池机器人</strong><small>03　/　Listing · A+</small></a>
+<a class="work-card-link" href="complete-case.html?project=a04"><img loading="lazy" decoding="async" src="assets/完整项目/a04-Cordless Mini Chainsaw/LP2.webp" width="1600" height="1600" alt=""><strong>便携无绳电锯</strong><small>04　/　Listing · A+</small></a>
+<a class="work-card-link" href="complete-case.html?project=a05"><img loading="lazy" decoding="async" src="assets/完整项目/a05-High Protein Instant Ramen-Spicy Fire Chicken/LP3.webp" width="1600" height="1600" alt=""><strong>高蛋白火鸡面</strong><small>05　/　Listing · A+</small></a>
+<a class="work-card-link" href="complete-case.html?project=a06"><img loading="lazy" decoding="async" src="assets/完整项目/a06-100W 2 Ports USB-C Charger/LP2.webp" width="1600" height="1600" alt=""><strong>100W 双口充电器</strong><small>06　/　Listing · A+</small></a>
+<a class="work-card-link" href="complete-case.html?project=a07"><img loading="lazy" decoding="async" src="assets/完整项目/a07-4.5QT Stainless Air fryer/LP2.webp" width="1600" height="1600" alt=""><strong>4.5QT 空气炸锅</strong><small>07　/　Listing · A+</small></a>
+<a class="work-card-link" href="complete-case.html?project=a08"><img loading="lazy" decoding="async" src="assets/完整项目/a08-12.6QT Air Fryer Oven/LP3.webp" width="1200" height="1600" alt=""><strong>12.6QT 空气炸烤箱</strong><small>08　/　Listing · A+</small></a>
+<a class="work-card-link" href="complete-case.html?project=a09"><img loading="lazy" decoding="async" src="assets/完整项目/a09-Shower Steamers/LP2.webp" width="1600" height="1600" alt=""><strong>香氛浴室蒸汽片</strong><small>09　/　Listing · A+</small></a></div>
+          </section>
+          <nav class="work-categories" aria-label="按设计领域浏览"><h2>其他设计领域</h2><a href="project.html?case=listing">商品主图 ↗</a><a href="project.html?case=aplus">Amazon A+ ↗</a><a href="project.html?case=packaging">包装设计 ↗</a><a href="project.html?case=identity">品牌 VI ↗</a><a href="project.html?case=motion">3D 视觉 ↗</a><a href="project.html?case=ai">产品视频 ↗</a></nav>
         </div>
       </section>
 
@@ -174,7 +163,7 @@
             <div class="approach__copy">
               <p class="approach__eyebrow">DESIGN THINKING / 设计判断</p>
               <h2 id="approach-title">画面之前，<br /><span>先把问题想清楚。</span></h2>
-              <p class="approach__intro">我先拆解购买疑问，再选择场景、3D、AI 与信息设计的表达方式，让每张图完成明确的沟通任务。</p>
+              <p class="approach__intro">从买家的疑问出发，用场景和图解让每一屏回答一个问题。</p>
 
               <div class="approach__steps" role="tablist" aria-label="视觉设计方法的三个步骤" aria-orientation="vertical">
                 <button class="approach__step is-active" type="button" role="tab" id="approach-tab-1" aria-controls="approach-panel-1" aria-selected="true" tabindex="0" data-approach-step="0">
@@ -291,6 +280,6 @@
       <a href="#top">Back to top</a>
     </footer>
 
-    <script src="script.js?v=5"></script>
+    <script src="script.js?v=1215"></script>
   </body>
 </html>

@@ -1,0 +1,16 @@
+
+.project-inquiry {display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(40px,6vw,92px) 6vw;background:radial-gradient(ellipse at right,#362148,transparent 70%),#16131e;color:#faf6ff}
+.project-inquiry strong {font:700 clamp(23px,3vw,46px)/1.35 system-ui;letter-spacing:-.035em}
+.project-inquiry a {background:#d1a5ff;border-radius:40px;padding:15px 26px;color:#20142e;font:700 15px/1.4 system-ui;text-decoration:none;white-space:nowrap}
+.project-inquiry a:hover {background:white}
+[data-brief] {font-size:14px;color:var(--accent);font-weight:700}
+body[data-project] .case-hero {grid-template-columns: .85fr 1.25fr;gap:4vw;min-height:0}
+body[data-project] .case-hero__visual {align-self:center}
+@media(max-width:900px){
+ body[data-project] .case-hero {grid-template-columns:1fr;padding-block:36px;gap:22px}
+ body[data-project] .case-hero__visual {width:100%;max-width:none}
+ body[data-project] .case-hero__kind {display:none}
+ body[data-project] .case-hero h1 {font-size:clamp(34px,8vw,52px);margin-bottom:12px}
+ body[data-project] .case-hero .explore {margin-top:0}
+ .project-inquiry {align-items:flex-start;flex-direction:column}
+}
